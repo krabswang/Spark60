@@ -4,7 +4,9 @@ import { join } from 'node:path';
 const REQUIRED_PATHS = [
   'AGENTS.md',
   'README.md',
+  'config/feishu-base.json',
   'config/feishu-fields.json',
+  'config/feishu-v001-record.json',
   'docs/第一阶段执行说明.md',
   'docs/environment-report.md',
   'docs/飞书多维表格字段.md',

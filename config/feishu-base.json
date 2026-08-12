@@ -1,0 +1,16 @@
+{
+  "name": "Spark60 制作台账",
+  "url": "https://kvcuemnnm8q.feishu.cn/base/SngQbarzLa2l3cs3fO7cCGAXnKg",
+  "base_token": "SngQbarzLa2l3cs3fO7cCGAXnKg",
+  "time_zone": "Asia/Shanghai",
+  "table": {
+    "name": "视频进度",
+    "table_id": "tbljTB4K6k1fHrNc",
+    "view_id": "vew11CvX5L",
+    "field_count": 15,
+    "record_count": 1
+  },
+  "records": {
+    "V001": "recvs62NnZwNYA"
+  }
+}

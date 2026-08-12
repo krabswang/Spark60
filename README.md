@@ -13,6 +13,8 @@
 3. [环境报告](docs/environment-report.md)
 4. [飞书多维表格字段](docs/飞书多维表格字段.md)
 
+飞书台账：[打开 Spark60 制作台账](https://kvcuemnnm8q.feishu.cn/base/SngQbarzLa2l3cs3fO7cCGAXnKg)
+
 ## 常用命令
 
 检查 Claude 内容包：

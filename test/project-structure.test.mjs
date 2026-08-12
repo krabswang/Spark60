@@ -23,6 +23,8 @@ test('报告缺少的飞书字段文件', async (t) => {
 
   const result = await inspectProject(emptyRoot);
 
+  assert.ok(result.missingPaths.includes('config/feishu-base.json'));
   assert.ok(result.missingPaths.includes('config/feishu-fields.json'));
+  assert.ok(result.missingPaths.includes('config/feishu-v001-record.json'));
   assert.ok(result.missingPaths.includes('docs/飞书多维表格字段.md'));
 });
