@@ -1,0 +1,13 @@
+{
+  "name": "spark60",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "check:v001": "node scripts/check-content-package.mjs Videos/V001/01_Claude内容包.md"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
