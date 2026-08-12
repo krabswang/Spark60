@@ -1,0 +1,109 @@
+[
+  {
+    "type": "text",
+    "name": "视频编号",
+    "description": "固定使用 V 加三位数字，例如 V001"
+  },
+  {
+    "type": "text",
+    "name": "选题"
+  },
+  {
+    "type": "text",
+    "name": "产品资料"
+  },
+  {
+    "type": "text",
+    "name": "目标人群"
+  },
+  {
+    "type": "select",
+    "name": "脚本状态",
+    "multiple": false,
+    "options": [
+      { "name": "待提供", "hue": "Gray" },
+      { "name": "待检查", "hue": "Blue" },
+      { "name": "可制作", "hue": "Green" },
+      { "name": "需修改", "hue": "Red" }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "数字人状态",
+    "multiple": false,
+    "options": [
+      { "name": "未开始", "hue": "Gray" },
+      { "name": "制作中", "hue": "Blue" },
+      { "name": "已完成", "hue": "Green" },
+      { "name": "需修改", "hue": "Red" }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "图片状态",
+    "multiple": false,
+    "options": [
+      { "name": "未开始", "hue": "Gray" },
+      { "name": "制作中", "hue": "Blue" },
+      { "name": "已完成", "hue": "Green" },
+      { "name": "需修改", "hue": "Red" }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "动态素材状态",
+    "multiple": false,
+    "options": [
+      { "name": "不需要", "hue": "Gray" },
+      { "name": "未开始", "hue": "Gray" },
+      { "name": "制作中", "hue": "Blue" },
+      { "name": "已完成", "hue": "Green" },
+      { "name": "需修改", "hue": "Red" }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "剪辑状态",
+    "multiple": false,
+    "options": [
+      { "name": "未开始", "hue": "Gray" },
+      { "name": "粗剪", "hue": "Blue" },
+      { "name": "精剪", "hue": "Wathet" },
+      { "name": "已导出", "hue": "Green" },
+      { "name": "需修改", "hue": "Red" }
+    ]
+  },
+  {
+    "type": "select",
+    "name": "审核状态",
+    "multiple": false,
+    "options": [
+      { "name": "未审核", "hue": "Gray" },
+      { "name": "需修改", "hue": "Red" },
+      { "name": "已通过", "hue": "Green" },
+      { "name": "已发布", "hue": "Purple" }
+    ]
+  },
+  {
+    "type": "datetime",
+    "name": "发布时间",
+    "style": { "format": "yyyy-MM-dd HH:mm" }
+  },
+  {
+    "type": "text",
+    "name": "成片位置"
+  },
+  {
+    "type": "number",
+    "name": "制作费用",
+    "style": { "type": "currency", "precision": 2, "currency_code": "CNY" }
+  },
+  {
+    "type": "text",
+    "name": "发布数据"
+  },
+  {
+    "type": "text",
+    "name": "备注"
+  }
+]
